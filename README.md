@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 👨‍💻 All of my projects are available at [piyushify.is-a.dev](piyushify.is-a.dev)
+- 👨‍💻 All of my projects are available at [piyushify](piyushify)
 
 - 📫 How to reach me **piyushsharma3042007@gmail.com**
 
