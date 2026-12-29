@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=28&duration=3000&pause=1000&color=C87B58&center=true&vCenter=true&width=650&lines=Hi+there+%F0%9F%91%8B%F0%9F%8F%BB+I'm+Piyush+Sharma;Web+dev+enthusiast" alt="Hi there, I'm Piyush Sharma. Web dev enthusiast." />
+<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=34&duration=3000&pause=1000&color=C87B58&center=true&vCenter=true&width=420&height=60&lines=Hi+there+%F0%9F%91%8B%F0%9F%8F%BB;I'm+Piyush+Sharma;Web+dev+enthusiast" alt="Hi there, I'm Piyush Sharma. Web dev enthusiast." />
 
 <p><i>Growing with the flow</i></p>
 
@@ -16,13 +16,13 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=22&color=C87B58&center=true&vCenter=true&repeat=false&width=500&lines=About+me" alt="About me" />
+<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=28&color=C87B58&center=true&vCenter=true&repeat=false&width=360&lines=About+me" alt="About me" />
 
 <p>I'm a BCA student with many interests,<br>still discovering the one that fits me best.</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=c87b58&height=3" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=22&color=C87B58&center=true&vCenter=true&repeat=false&width=500&lines=What+I+am+up+to" alt="What I am up to" />
+<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=28&color=C87B58&center=true&vCenter=true&repeat=false&width=360&lines=What+I+am+up+to" alt="What I am up to" />
 
 <p>
 <img src="https://img.shields.io/badge/Loves-Web_Dev-c87b58?style=flat&labelColor=483e3f" height="30" alt="Loves Web Dev" />
