@@ -1,22 +1,41 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=28&duration=3000&pause=1000&color=C87B58&center=true&vCenter=true&width=500&lines=Hi+there+%F0%9F%91%8B%F0%9F%8F%BB+I'm+Piyush+Sharma;Web+dev+enthusiast;Growing+with+the+flow" alt="Hi there, I'm Piyush Sharma. Web dev enthusiast. Growing with the flow." />
+<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=28&duration=3000&pause=1000&color=C87B58&center=true&vCenter=true&width=650&lines=Hi+there+%F0%9F%91%8B%F0%9F%8F%BB+I'm+Piyush+Sharma;Web+dev+enthusiast" alt="Hi there, I'm Piyush Sharma. Web dev enthusiast." />
 
 <p><i>Growing with the flow</i></p>
 
-[![Website](https://img.shields.io/badge/Website-piyushify.is--a.dev-c87b58?style=for-the-badge&labelColor=483e3f)](https://piyushify.is-a.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-piyushify-483e3f?style=for-the-badge&labelColor=483e3f)](https://www.linkedin.com/in/piyushify)
-[![Email](https://img.shields.io/badge/Email-Say_hello-483e3f?style=for-the-badge&labelColor=483e3f)](mailto:piyushsharma3042007@gmail.com)
+<p>
+<a href="https://piyushify.is-a.dev"><img src="https://img.shields.io/badge/Website-piyushify.is--a.dev-c87b58?style=flat&labelColor=483e3f" height="30" alt="Website" /></a>
+<a href="https://www.linkedin.com/in/piyushify"><img src="https://img.shields.io/badge/LinkedIn-piyushify-c87b58?style=flat&labelColor=483e3f" height="30" alt="LinkedIn" /></a>
+<a href="mailto:piyushsharma3042007@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-c87b58?style=flat&labelColor=483e3f" height="30" alt="Email" /></a>
+</p>
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=c87b58&height=3" width="100%" alt="" />
 
-### About me
+<div align="center">
 
-I'm a BCA student with many interests, still discovering the one that fits me best. I love web development, and I'm currently learning Python and exploring app development.
+<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=22&color=C87B58&center=true&vCenter=true&repeat=false&width=500&lines=About+me" alt="About me" />
 
-- 🌐 Loves: web development
-- 🐍 Learning: Python
-- 📱 Exploring: app development
-- 🔭 Always curious to try something new
+<p>I'm a BCA student with many interests,<br>still discovering the one that fits me best.</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=c87b58&height=3" width="100%" alt="" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=22&color=C87B58&center=true&vCenter=true&repeat=false&width=500&lines=What+I+am+up+to" alt="What I am up to" />
+
+<p>
+<img src="https://img.shields.io/badge/Loves-Web_Dev-c87b58?style=flat&labelColor=483e3f" height="30" alt="Loves Web Dev" />
+<img src="https://img.shields.io/badge/Learning-Python-c87b58?style=flat&labelColor=483e3f" height="30" alt="Learning Python" />
+<img src="https://img.shields.io/badge/Exploring-App_Dev-c87b58?style=flat&labelColor=483e3f" height="30" alt="Exploring App Dev" />
+</p>
+
+<p><i>Always curious to try something new</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=c87b58&height=3" width="100%" alt="" />
+
+<p>Want to see my projects?</p>
+
+<p><a href="https://piyushify.is-a.dev"><img src="https://img.shields.io/badge/Visit-piyushify.is--a.dev-c87b58?style=flat&labelColor=483e3f" height="30" alt="Visit piyushify.is-a.dev" /></a></p>
+
+</div>
